@@ -408,3 +408,56 @@ h6 {
     transform: scale(1.1);
     cursor: pointer;
 }
+
+.part8{
+    body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #222; /* Ensures content above the footer looks right */
+}
+
+.social-footer {
+    background-color: #000; /* Black background as seen in the image */
+    padding: 20px;
+    width: 100%;
+    /* Flexbox used to arrange items in a row, with space evenly */
+    display: flex;
+    justify-content: space-around;
+    box-sizing: border-box;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap onto the next line on smaller screens */
+    gap: 30px 40px; /* Space between rows and columns */
+    justify-content: center;
+    width: 100%;
+    
+}
+
+.social-link {
+    color: #fff; /* White text color */
+    text-decoration: none; /* Removes underlines from links */
+    display: flex;
+    
+    align-items: center; /* Aligns icon and text vertically */
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.social-icon {
+    margin-right: 10px; /* Space between the icon and the text */
+    font-size: 18px;
+}
+
+/* Optional: Add a subtle hover effect */
+.social-link:hover {
+    color: #aaa;
+}
+
+}
+
+.f2{
+  gap: 10px;
+}
