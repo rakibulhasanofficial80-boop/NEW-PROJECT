@@ -10,9 +10,17 @@ body, html {height: 100%;font-family: 'Helvetica Neue', Helvetica, Arial, sans-s
 
 
 /* Part 1*/
-.part1 {height: 100vh;position: relative;margin: 0;padding: 0;display: flex;}
+.part1 {
+    height: 100vh;
+    position: relative;
+    margin: 0;padding: 0;
+    display: flex;}
 
-.myVideo {position: absolute;right: 0;bottom: 0;min-width: 100%; min-height: 100%;}
+.myVideo {
+    position: absolute;
+    right: 0;
+    bottom: 0;min-width:
+     100%; min-height: 100%;}
 
 /* Navbar Overlay */
 .navbar {position: absolute;top: 0;left: 0;width: 100%;display: flex;align-items: center;padding: 10px;gap: 40px;
@@ -397,6 +405,6 @@ h6 {
   height: 70vh;
 }
 .part1 :hover, .part2 :hover ,.part3 :hover ,.part3s1 :hover, .part3s2 :hover ,.part4 :hover{
-    transform: scale(.9);
+    transform: scale(1.1);
     cursor: pointer;
 }
